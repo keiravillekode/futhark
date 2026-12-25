@@ -474,6 +474,14 @@
         "difficulty": 5
       },
       {
+        "slug": "list-ops",
+        "name": "List Ops",
+        "uuid": "c1df3137-4cb1-478a-98e3-efcc7cabaacc",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
         "slug": "nth-prime",
         "name": "Nth Prime",
         "uuid": "fe8e3e7e-f239-40dc-8f3e-e07fa099da36",
