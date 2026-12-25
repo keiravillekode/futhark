@@ -258,6 +258,14 @@
         "difficulty": 3
       },
       {
+        "slug": "simple-cipher",
+        "name": "Simple Cipher",
+        "uuid": "4317d084-b822-475c-8055-0e9630592c22",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 3
+      },
+      {
         "slug": "space-age",
         "name": "Space Age",
         "uuid": "8ad75c62-4a5a-4722-b439-cd4e29c8f7ab",
