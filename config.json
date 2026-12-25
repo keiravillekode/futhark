@@ -602,6 +602,14 @@
         "difficulty": 7
       },
       {
+        "slug": "camicia",
+        "name": "Camicia",
+        "uuid": "804fbff7-b2a4-4ba4-a8b3-41750328f282",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 7
+      },
+      {
         "slug": "change",
         "name": "Change",
         "uuid": "3aa8ad23-2691-478f-9a50-4c14ad6b753e",
