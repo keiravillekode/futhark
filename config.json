@@ -114,6 +114,14 @@
         "difficulty": 3
       },
       {
+        "slug": "allergies",
+        "name": "Allergies",
+        "uuid": "0985b635-5988-4cd4-af6e-8df47799c176",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 3
+      },
+      {
         "slug": "binary-search",
         "name": "Binary Search",
         "uuid": "977f91d1-b99f-46e5-bf5d-84947d517030",
