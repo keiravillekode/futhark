@@ -634,6 +634,14 @@
         "difficulty": 7
       },
       {
+        "slug": "tournament",
+        "name": "Tournament",
+        "uuid": "98d50168-e275-422c-ab63-2ee9fbc4ee35",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 7
+      },
+      {
         "slug": "dominoes",
         "name": "Dominoes",
         "uuid": "4415c54b-162c-47df-a8c7-c47ff0effdb7",
