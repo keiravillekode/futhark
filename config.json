@@ -490,6 +490,14 @@
         "difficulty": 5
       },
       {
+        "slug": "resistor-color-tolerance",
+        "name": "Resistor Color Tolerance",
+        "uuid": "dab91bfa-0493-40d9-a882-0dafea2043fe",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
         "slug": "run-length-encoding",
         "name": "Run-Length Encoding",
         "uuid": "9b14d6e1-bd0e-4450-817f-e6e2c3958a3d",
