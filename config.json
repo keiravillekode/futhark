@@ -402,6 +402,14 @@
         "difficulty": 4
       },
       {
+        "slug": "save-the-cow",
+        "name": "Save the Cow",
+        "uuid": "c83f2582-ba25-4672-a88a-a097905d9afa",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4
+      },
+      {
         "slug": "series",
         "name": "Series",
         "uuid": "4f4ae55e-e180-47d9-90bf-be104a3f7b31",
