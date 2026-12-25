@@ -586,6 +586,14 @@
         "difficulty": 6
       },
       {
+        "slug": "swift-scheduling",
+        "name": "Swift Scheduling",
+        "uuid": "7e5aac16-f4be-4615-a6dd-349763f0cdbd",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 6
+      },
+      {
         "slug": "yacht",
         "name": "Yacht",
         "uuid": "38f12f0f-13c0-4265-a00f-bbe3fc887dea",
