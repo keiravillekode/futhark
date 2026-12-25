@@ -610,6 +610,14 @@
         "difficulty": 7
       },
       {
+        "slug": "go-counting",
+        "name": "Go Counting",
+        "uuid": "9d5acc4d-cee6-4186-8886-d56c593902be",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 7
+      },
+      {
         "slug": "pig-latin",
         "name": "Pig Latin",
         "uuid": "c0bd0c12-6ca9-424b-8300-adfda73aaaf4",
