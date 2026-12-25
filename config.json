@@ -634,6 +634,14 @@
         "difficulty": 7
       },
       {
+        "slug": "word-count",
+        "name": "Word Count",
+        "uuid": "29f2624a-935f-4ff6-b2a4-6411d0c72f7b",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 7
+      },
+      {
         "slug": "dominoes",
         "name": "Dominoes",
         "uuid": "4415c54b-162c-47df-a8c7-c47ff0effdb7",
