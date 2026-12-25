@@ -554,6 +554,14 @@
         "difficulty": 6
       },
       {
+        "slug": "prism",
+        "name": "Prism",
+        "uuid": "de465e3f-0564-43d2-bd73-d9e0ea9d1ce1",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 6
+      },
+      {
         "slug": "pythagorean-triplet",
         "name": "Pythagorean Triplet",
         "uuid": "5fbba379-44b1-445d-b2c2-7191e4706fae",
