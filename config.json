@@ -178,6 +178,14 @@
         "difficulty": 3
       },
       {
+        "slug": "nucleotide-count",
+        "name": "Nucleotide Count",
+        "uuid": "0af602c3-4ab0-4713-9e22-f333453b5f30",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 3
+      },
+      {
         "slug": "pangram",
         "name": "Pangram",
         "uuid": "24d20d07-4c11-43f7-9af7-2b279e87dc58",
