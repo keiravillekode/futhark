@@ -458,6 +458,14 @@
         "difficulty": 5
       },
       {
+        "slug": "gigasecond",
+        "name": "Gigasecond",
+        "uuid": "f933edc4-da08-44e4-b2a9-6c9f22d0ba70",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
         "slug": "high-scores",
         "name": "High Scores",
         "uuid": "d20b330c-6018-4cc3-990e-9b4f6cf237fe",
