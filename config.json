@@ -450,6 +450,14 @@
         "difficulty": 5
       },
       {
+        "slug": "complex-numbers",
+        "name": "Complex Numbers",
+        "uuid": "2c6ec726-3c63-4ffa-bdff-3ebb3f35ff87",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
         "slug": "crypto-square",
         "name": "Crypto Square",
         "uuid": "d833b43d-fd4a-4f0a-b80e-9b81b4f34ad1",
