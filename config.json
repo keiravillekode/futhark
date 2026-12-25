@@ -122,6 +122,14 @@
         "difficulty": 3
       },
       {
+        "slug": "clock",
+        "name": "Clock",
+        "uuid": "d71a75b6-578d-4f90-9d1b-c4748429f5a2",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 3
+      },
+      {
         "slug": "collatz-conjecture",
         "name": "Collatz Conjecture",
         "uuid": "84147404-fa0a-43e7-9df1-81a9e21e2c81",
