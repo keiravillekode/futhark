@@ -666,6 +666,14 @@
         "difficulty": 8
       },
       {
+        "slug": "poker",
+        "name": "Poker",
+        "uuid": "d2c17ed9-3387-4de9-a7f4-a4abadc60a1e",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 8
+      },
+      {
         "slug": "spiral-matrix",
         "name": "Spiral Matrix",
         "uuid": "4d8c6bd6-0dbc-4360-a525-a6c80d3200f5",
