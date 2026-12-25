@@ -314,6 +314,14 @@
         "difficulty": 4
       },
       {
+        "slug": "etl",
+        "name": "ETL",
+        "uuid": "55df0f32-c1c9-4175-978f-c9467556b46c",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4
+      },
+      {
         "slug": "house",
         "name": "House",
         "uuid": "16c14b43-da82-4e8e-a07e-9387fe69ad0a",
